@@ -1,8 +1,49 @@
-# Hi, I'm Aditya Raj
+```text
+ █████╗ ██████╗ ██╗████████╗██╗   ██╗ █████╗     ██████╗  █████╗      ██╗
+██╔══██╗██╔══██╗██║╚══██╔══╝╚██╗ ██╔╝██╔══██╗    ██╔══██╗██╔══██╗     ██║
+███████║██║  ██║██║   ██║    ╚████╔╝ ███████║    ██████╔╝███████║     ██║
+██╔══██║██║  ██║██║   ██║     ╚██╔╝  ██╔══██║    ██╔══██╗██╔══██║██   ██║
+██║  ██║██████╔╝██║   ██║      ██║   ██║  ██║    ██║  ██║██║  ██║╚█████╔╝
+╚═╝  ╚═╝╚═════╝ ╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝
+             software engineer  ·  builds  ·  tests  ·  ships
+```
 
-Software engineer in Gurugram, India. I build web apps end to end, from the database to the interface.
+**Hey, I'm Aditya.** I build software, and then I try to break it.
 
-[Portfolio](https://logic1391.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/aditya-raj-23844a213)
+I make full-stack web apps from the database to the interface. In 2026 I spent
+six months at **Ethara AI** creating benchmarks that check whether AI coding
+agents' fixes really pass the tests. Based in Varanasi, India.
+
+```text
+   ┌─────────┐      ┌─────────┐      ┌─────────┐
+   │  BUILD  │ ───► │  TEST   │ ───► │  SHIP   │
+   └─────────┘      └─────────┘      └─────────┘
+        ▲                                 │
+        └──────────── repeat ─────────────┘
+```
+
+```console
+$ pytest aditya/ -v
+
+collected 6 items
+
+about/role.py::software_engineer ................ PASSED
+about/home.py::varanasi_india ................... PASSED
+about/degree.py::btech_cse_cloud_and_ml_2026 .... PASSED
+about/work.py::ethara_ai_llm_benchmarks ......... PASSED
+about/build.py::full_stack_apps ................. PASSED
+about/life.py::football_silver_and_bronze ....... PASSED
+
+=============== 6 passed, 0 failed in 0.01s ===============
+status: open to new roles
+```
+
+```text
+languages   Python · JavaScript · TypeScript · Java · SQL
+backend     Node.js · FastAPI · Flask · PostgreSQL · MongoDB
+infra       Docker · Kubernetes · AWS · GitHub Actions · Linux
+ai          LLM evaluation · agent benchmarks · RL trajectories
+```
 
 ## Projects
 
@@ -14,3 +55,5 @@ Software engineer in Gurugram, India. I build web apps end to end, from the data
 | **[Prestige](https://github.com/logic1391/career-ai-bloom-31)** | Scores a resume against a job description, finds missing skills and runs practice interviews. | React, TypeScript, Supabase |
 | **[Disease Prediction](https://github.com/logic1391/Disease_Prediction)** | Runs three machine-learning models on routine measurements for diabetes, heart disease and Parkinson's. For educational use. | Python, Flask, scikit-learn |
 | **[Meme Mirror](https://github.com/logic1391/meme-mirror)** | Reads your expression from the webcam and shows the meme that matches it. | Python, OpenCV, MediaPipe |
+
+**[Portfolio](https://logic1391.github.io/portfolio)** · **[LinkedIn](https://www.linkedin.com/in/aditya-raj-23844a213)** · **[Email](mailto:raj3aditya@gmail.com)** · open to new roles
